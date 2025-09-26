@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameStore - Preguntas Frecuentes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i>🎮</i> GameStore
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="Catalogo.html">Juegos</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                    <li class="cart-icon" id="cartIcon">
+                        🛒 <span class="cart-count">0</span>
+                        <span class="sr-only">Carrito de compras</span>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container">
+            <h1>Preguntas Frecuentes</h1>
+            <p>Encuentra respuestas a las preguntas más comunes sobre nuestros productos y servicios.</p>
+            <a href="#faq" class="btn">Explorar Preguntas</a>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE PREGUNTAS FRECUENTES -->
+    <section id="faq">
+        <div class="container">
+            <h2 class="section-title">Preguntas Frecuentes</h2>
+            
+            <div class="faq-container">
+                <div class="faq-search">
+                    <input type="text" id="faqSearch" placeholder="Buscar en preguntas frecuentes...">
+                </div>
+                
+                <div class="faq-categories">
+                    <div class="faq-category active" data-category="all">Todas</div>
+                    <div class="faq-category" data-category="descargas">Descargas</div>
+                    <div class="faq-category" data-category="pagos">Pagos</div>
+                    <div class="faq-category" data-category="cuenta">Cuenta</div>
+                    <div class="faq-category" data-category="soporte">Soporte</div>
+                </div>
+                
+                <div class="faq-list">
+                    <!-- Pregunta 1 -->
+                    <details data-category="descargas">
+                        <summary>1. ¿Cómo descargo un juego que ya compré?</summary>
+                        <div class="faq-content">
+                            <ul>
+                                <li><strong>Solución 1:</strong> Ingresa a tu cuenta → “Mi biblioteca” → haz clic en “Descargar” junto al juego.</li>
+                                <li><strong>Solución 2:</strong> Revisa tu correo de confirmación; te enviamos un enlace de descarga directa.</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- Pregunta 2 -->
+                    <details data-category="descargas">
+                        <summary>2. ¿Por qué la descarga es muy lenta?</summary>
+                        <div class="faq-content">
+                            <ul>
+                                <li><strong>Solución 1:</strong> Verifica tu velocidad de Internet y reinicia el router.</li>
+                                <li><strong>Solución 2:</strong> Cambia el servidor de descarga o ajusta el límite de velocidad en configuración.</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- Pregunta 3 -->
+                    <details data-category="pagos">
+                        <summary>3. ¿Puedo pedir un reembolso?</summary>
+                        <div class="faq-content">
+                            <ul>
+                                <li><strong>Solución 1:</strong> Solicita el reembolso dentro de los primeros 14 días después de la compra.</li>
+                                <li><strong>Solución 2:</strong> Asegúrate de que no hayas jugado más de 2 horas del juego.</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- Pregunta 4 -->
+                    <details data-category="soporte">
+                        <summary>4. ¿Cómo contacto al soporte técnico?</summary>
+                        <div class="faq-content">
+                            <ul>
+                                <li><strong>Solución 1:</strong> Envía un email a soporte@gamestore.com con tu número de pedido.</li>
+                                <li><strong>Solución 2:</strong> Usa el chat en vivo en la sección “Soporte” de nuestra web.</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- Pregunta 5 -->
+                    <details data-category="pagos">
+                        <summary>5. ¿Qué métodos de pago aceptan?</summary>
+                        <div class="faq-content">
+                            <ul>
+                                <li><strong>Solución 1:</strong> Aceptamos tarjetas de crédito/débito nacionales e internacionales.</li>
+                                <li><strong>Solución 2:</strong> También puedes pagar usando criptomonedas compatibles como BTC, ETH o USDC.</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- Pregunta 6 -->
+                    <details data-category="pagos">
+                        <summary>6. ¿Es seguro comprar aquí?</summary>
+                        <div class="faq-content">
+                            <ul>
+                                <li><strong>Solución 1:</strong> Usamos cifrado TLS/SSL para proteger tus datos durante la compra.</li>
+                                <li><strong>Solución 2:</strong> Puedes habilitar autenticación de dos factores (2FA) en tu cuenta.</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- Pregunta 7 -->
+                    <details data-category="cuenta">
+                        <summary>7. ¿Puedo usar claves de activación de otras tiendas?</summary>
+                        <div class="faq-content">
+                            <ul>
+                                <li><strong>Solución 1:</strong> Depende del juego; verifica con nosotros si la clave es compatible.</li>
+                                <li><strong>Solución 2:</strong> Si no es compatible, ofrecemos cambiarla por una versión correcta si nos lo haces saber antes de usarla.</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- Pregunta 8 -->
+                    <details data-category="cuenta">
+                        <summary>8. ¿El juego queda en mi biblioteca para siempre?</summary>
+                        <div class="faq-content">
+                            <ul>
+                                <li><strong>Solución 1:</strong> Sí, mientras mantengas tu cuenta activa tendrás acceso perpetuo.</li>
+                                <li><strong>Solución 2:</strong> En casos raros, si se revoca la licencia, te notificaremos con antelación.</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- Pregunta 9 -->
+                    <details data-category="cuenta">
+                        <summary>9. ¿Puedo compartir el juego con un amigo?</summary>
+                        <div class="faq-content">
+                            <ul>
+                                <li><strong>Solución 1:</strong> No, las licencias son individuales e intransferibles.</li>
+                                <li><strong>Solución 2:</strong> Usen funciones como "modo familia" si la plataforma del juego lo permite (según condiciones).</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- Pregunta 10 -->
+                    <details data-category="descargas">
+                        <summary>10. ¿Qué hago si el juego no se instala correctamente?</summary>
+                        <div class="faq-content">
+                            <ul>
+                                <li><strong>Solución 1:</strong> Verifica que tu sistema cumpla los requisitos mínimos del juego.</li>
+                                <li><strong>Solución 2:</strong> Reinstala desde "Mi biblioteca" o usa el instalador oficial del cliente.</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- Pregunta 11 -->
+                    <details data-category="descargas">
+                        <summary>11. ¿Cómo recupero una descarga interrumpida?</summary>
+                        <div class="faq-content">
+                            <ul>
+                                <li><strong>Solución 1:</strong> Entra de nuevo al cliente y reanuda la descarga desde donde se quedó.</li>
+                                <li><strong>Solución 2:</strong> Elimina archivos corruptos parciales y comienza una descarga limpia.</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- Pregunta 12 -->
+                    <details data-category="cuenta">
+                        <summary>12. ¿Qué hago si olvidé mi contraseña?</summary>
+                        <div class="faq-content">
+                            <ul>
+                                <li><strong>Solución 1:</strong> Usa la opción "¿Olvidaste tu contraseña?" para restablecerla por email.</li>
+                                <li><strong>Solución 2:</strong> Contacta al soporte técnico para que genere un enlace de recuperación.</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- Pregunta 13 -->
+                    <details data-category="cuenta">
+                        <summary>13. ¿Puedo cambiar el correo de la cuenta?</summary>
+                        <div class="faq-content">
+                            <ul>
+                                <li><strong>Solución 1:</strong> En tu perfil, ve a "Configuración de cuenta" y cambia el correo.</li>
+                                <li><strong>Solución 2:</strong> Si no puedes hacerlo, contacta al soporte con tu identificación y datos actuales.</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- Pregunta 14 -->
+                    <details data-category="pagos">
+                        <summary>14. ¿Puedo cancelar una compra antes de descargar?</summary>
+                        <div class="faq-content">
+                            <ul>
+                                <li><strong>Solución 1:</strong> Sí, mientras no hayas iniciado la descarga puedes pedir cancelación y reembolso.</li>
+                                <li><strong>Solución 2:</strong> Si ya descargaste, puedes solicitar reembolso para revisión.</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- Pregunta 15 -->
+                    <details data-category="cuenta">
+                        <summary>15. ¿Cuántas consolas/PC puedo activar con una licencia?</summary>
+                        <div class="faq-content">
+                            <ul>
+                                <li><strong>Solución 1:</strong> Generalmente una licencia es para un dispositivo a la vez.</li>
+                                <li><strong>Solución 2:</strong> Consulta las condiciones específicas del juego para múltiples activaciones.</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- Pregunta 16 -->
+                    <details data-category="cuenta">
+                        <summary>16. ¿Puedo cambiar de plataforma (PC a consola) con mi compra?</summary>
+                        <div class="faq-content">
+                            <ul>
+                                <li><strong>Solución 1:</strong> No, la licencia es específica para la plataforma comprada.</li>
+                                <li><strong>Solución 2:</strong> En ciertos casos especiales, ofrecemos cross-buy; contáctanos para revisar.</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- Pregunta 17 -->
+                    <details data-category="soporte">
+                        <summary>17. ¿Qué hacer si el juego da error al ejecutarse?</summary>
+                        <div class="faq-content">
+                            <ul>
+                                <li><strong>Solución 1:</strong> Verifica los controladores de tu tarjeta gráfica y actualízalos.</li>
+                                <li><strong>Solución 2:</strong> Ejecuta como administrador o en modo compatibilidad del sistema.</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- Pregunta 18 -->
+                    <details data-category="cuenta">
+                        <summary>18. ¿Por qué no veo el juego en mi biblioteca?</summary>
+                        <div class="faq-content">
+                            <ul>
+                                <li><strong>Solución 1:</strong> Asegúrate de iniciar sesión con la cuenta correcta usada para la compra.</li>
+                                <li><strong>Solución 2:</strong> Contacta soporte con el comprobante de compra para verificar.</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- Pregunta 19 -->
+                    <details data-category="descargas">
+                        <summary>19. ¿Puedo usar VPN para descargar?</summary>
+                        <div class="faq-content">
+                            <ul>
+                                <li><strong>Solución 1:</strong> En general no recomendamos VPN porque puede afectar la velocidad o bloqueo regional.</li>
+                                <li><strong>Solución 2:</strong> Si usas VPN, elige servidores cercanos y desactívalo para el pago.</li>
+                            </ul>
+                        </div>
+                    </details>
+
+                    <!-- Pregunta 20 -->
+                    <details data-category="pagos">
+                        <summary>20. ¿Qué hago si mi pago fue rechazado?</summary>
+                        <div class="faq-content">
+                            <ul>
+                                <li><strong>Solución 1:</strong> Verifica que los datos de tu tarjeta sean correctos (vencimiento, CVV).</li>
+                                <li><strong>Solución 2:</strong> Contacta con tu banco para autorizar la transacción.</li>
+                            </ul>
+                        </div>
+                    </details>
+                </div>
+                
+                <div class="faq-help">
+                    <h3>¿No encontraste la respuesta que buscabas?</h3>
+                    <p>Nuestro equipo de soporte está disponible para ayudarte con cualquier pregunta adicional.</p>
+                    <a href="mailto:soporte@gamestore.com" class="btn">Contactar Soporte</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- FOOTER -->
+    <footer id="contacto">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>GameStore</h3>
+                    <p>Tu tienda de confianza para videojuegos. Ofrecemos los mejores títulos para todas las plataformas con precios competitivos.</p>
+                  <div class="social-links">
+                    <a href="https://www.facebook.com" target="_blank">
+                      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/2021_Facebook_icon.svg/2048px-2021_Facebook_icon.svg.png" alt="Facebook">
+                    </a>
+                    
+                    <a href="https://www.twitter.com" target="_blank">
+                      <img src="https://cdn-icons-png.flaticon.com/512/2496/2496110.png" alt="Twitter">
+                    </a>
+                    
+                    <a href="https://www.instagram.com" target="_blank">
+                      <img src="https://img.freepik.com/vector-gratis/logotipo-instagram_1199-122.jpg?semt=ais_hybrid&w=740&q=80" alt="Instagram">
+                    </a>
+                    
+                    <a href="https://www.youtube.com" target="_blank">
+                      <img src="https://img.freepik.com/vector-premium/logotipo-redondo-youtube-aislado-fondo-blanco_469489-983.jpg?semt=ais_hybrid&w=740&q=80" alt="YouTube">
+                    </a>
+                  </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="Catalogo.html">Juegos</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Ayuda</h3>
+                    <ul>
+                        <li><a href="PreguntasFrecuentes.html">Preguntas Frecuentes</a></li>
+                        <li><a href="TerminosYCondiciones.html">Términos y Condiciones</a></li>
+                        <li><a href="PoliticasDePrivacidad.html">Política de Privacidad</a></li>
+                        <li><a href="SoporteTecnico.html">Soporte Técnico</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <ul>
+                        <li>📧 info@gamestore.com</li>
+                        <li>📞 +1 234 567 890</li>
+                        <li>📍 123 Calle Principal, Ciudad</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2023 GameStore. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Funcionalidad para la búsqueda en FAQ
+        document.getElementById('faqSearch').addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            const faqItems = document.querySelectorAll('details');
+            
+            faqItems.forEach(item => {
+                const question = item.querySelector('summary').textContent.toLowerCase();
+                const answer = item.querySelector('.faq-content').textContent.toLowerCase();
+                
+                if (question.includes(searchTerm) || answer.includes(searchTerm)) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
+
+        // Funcionalidad para filtrar por categorías
+        document.querySelectorAll('.faq-category').forEach(category => {
+            category.addEventListener('click', function() {
+                // Remover clase active de todas las categorías
+                document.querySelectorAll('.faq-category').forEach(cat => {
+                    cat.classList.remove('active');
+                });
+                
+                // Agregar clase active a la categoría clickeada
+                this.classList.add('active');
+                
+                const selectedCategory = this.getAttribute('data-category');
+                const faqItems = document.querySelectorAll('details');
+                
+                if (selectedCategory === 'all') {
+                    // Mostrar todas las preguntas
+                    faqItems.forEach(item => {
+                        item.style.display = 'block';
+                    });
+                } else {
+                    // Mostrar solo preguntas de la categoría seleccionada
+                    faqItems.forEach(item => {
+                        if (item.getAttribute('data-category') === selectedCategory) {
+                            item.style.display = 'block';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                }
+            });
+        });
+
+        // Funcionalidad para abrir/cerrar preguntas con animación
+        document.querySelectorAll('details').forEach(detail => {
+            detail.addEventListener('toggle', function() {
+                if (this.open) {
+                    this.style.maxHeight = this.scrollHeight + 'px';
+                } else {
+                    this.style.maxHeight = null;
+                }
+            });
+        });
+
+        // Inicializar estilos para las preguntas
+        document.querySelectorAll('details').forEach(detail => {
+            detail.style.transition = 'max-height 0.3s ease, box-shadow 0.3s ease';
+        });
+    </script>
+</body>
+</html>
